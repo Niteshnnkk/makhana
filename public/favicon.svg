@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B7355" />
+      <stop offset="100%" stop-color="#6B5D52" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="30" cy="30" r="28" fill="#F8F5F2" stroke="#8B7355" stroke-width="1" />
+  <text
+    x="30"
+    y="42"
+    text-anchor="middle"
+    font-family="serif"
+    font-weight="bold"
+    font-size="32"
+    fill="url(#logoGradient)"
+    filter="url(#glow)"
+  >N</text>
+</svg>
